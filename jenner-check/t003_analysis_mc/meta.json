@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_analysis_mc",
+  "source_file": "STAT6250-02_s17-team-3_project2_data_analysis_by_MC.sas",
+  "source_blob_sha": "1045864fa3f8b8a7226c15f5d5a6f82863919e91",
+  "source_commit": "b72488515ab4b062a1ed024f6afdbdbb050df940",
+  "notes": "MC's three research questions (top areas by GRADS with dropout columns, top 4 districts by GRADRATE, top counties by GRADS vs GRADRATE) run unmodified via PROC SORT + PROC PRINT with original titles/footnotes intact. The OS 'cd' shell-out and sibling include were replaced with a 15-school DATALINES sample matching the merged Graduates_analytic_file layout (CDS_CODE COUNTY DISTRICT SCHOOL D9-D12 GRADS GRADRATE), including a few very-high-gradrate district rows so the top-4-by-gradrate question has real separation."
+}

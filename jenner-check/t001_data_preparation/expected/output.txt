@@ -1,0 +1,9 @@
+
+      CDS_CODE   COUNTY                            DISTRICT               SCHOOL  TOTAL  GRADS  GRADRATE
+--------------  -------  ----------------------------------  -------------------  -----  -----  --------
+01100170109835  Alameda  Alameda County Office of Education  FAME Public Charter     39     39      80.5
+01100170112607  Alameda  Alameda County Office of Education  Envision Academy         0     41      85.1
+01100170118489  Alameda  Alameda Unified                     Alameda High             0     44      69.4
+01100170130401  Alameda  Alameda Unified                     Encinal High             0     17        75
+01100170130419  Fresno   Fresno Unified                      Fresno High             11     76      68.3
+

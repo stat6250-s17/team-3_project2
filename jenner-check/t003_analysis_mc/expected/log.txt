@@ -1,0 +1,46 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA Graduates_analytic_file
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote Graduates_analytic_file (15 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=Graduates_analytic_file
+
+NOTE: Read 15 rows from Graduates_analytic_file.
+NOTE: Wrote Graduates_analytic_file_MC1 (15 rows, 10 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=Graduates_analytic_file
+
+NOTE: Read 15 rows from Graduates_analytic_file.
+NOTE: Wrote Graduates_analytic_file_MC2 (15 rows, 10 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=Graduates_analytic_file
+
+NOTE: Read 15 rows from Graduates_analytic_file.
+NOTE: Wrote Graduates_analytic_file_MC3 (15 rows, 10 columns).
+NOTE: PROC SORT statement used.
+NOTE: Option TITLE changed to Research Question: How do the top 30 school areas of California in total graduate students compare to their dropout student numbers..
+NOTE: Option TITLE2 changed to Rationale:  It would be intriguing to see if the areas with the highest number of graduates would also be among the highest number of dropouts..
+NOTE: Option FOOTNOTE1 changed to Though it is not entirely clear, each county or school district total has about a 20-30% dropout rate when compared to total graduates..
+NOTE: Option FOOTNOTE2 changed to The county/school district with the highest number of graduates, Los Angeles county, has about a 30% dropout rate..
+NOTE: PROC PRINT data=Graduates_analytic_file_MC1
+
+NOTE: PROC PRINT completed: 15 observations printed, 8 variables
+NOTE: Option TITLE changed to Research Question:  What are the top four school districts that have the highest percentage of graduate students?.
+NOTE: Option TITLE2 changed to Rationale: Knowing which areas of California succeed the highest in education is a major factor to be looked at because it can determine what school district parents would want to send their children to school at.  Though each school within a district is different, indicating the school district that has the hihest graduataion rate is what will be looked at by parents as well as the California department of education..
+NOTE: Option FOOTNOTE1 changed to Palos Verdes Peninsula Unified and Poway Unified had the highest gradrate of all school districts in California at 99.8%..
+NOTE: Option FOOTNOTE2 changed to Acalanes and Capistrano are the other school districts among the top four highest gradrates..
+NOTE: PROC PRINT data=Graduates_analytic_file_MC2
+
+NOTE: PROC PRINT completed: 4 observations printed, 2 variables
+NOTE: Option TITLE changed to How do the top 10 counties with the highest number of graduates compare to their graduation rate percentage and how does it compare to the overall graduation percentage in California..
+NOTE: Option TITLE2 changed to Rationale: It should be interesting to see whether the schools with the highest number of graduates are at the top of list because of their graduation rate, or if it is just because they have a much larger number of students..
+NOTE: Option FOOTNOTE1 changed to Orange county has the highest gradrate among the top 10 schools in terms of graduates at 87.5%.  Fresno county has the lowest at 70.4%..
+NOTE: Option FOOTNOTE2 changed to It appears as though all of the gradrates for the top counties have a relatviely similar percentage to the state percentage of 80.5%..
+NOTE: PROC PRINT data=Graduates_analytic_file_MC3
+
+NOTE: PROC PRINT completed: 12 observations printed, 3 variables

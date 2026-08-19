@@ -1,0 +1,65 @@
+Research Question: How do the top 30 school areas of California in total graduate students compare to their dropout student numbers.
+Rationale:  It would be intriguing to see if the areas with the highest number of graduates would also be among the highest number of dropouts.
+
+
+  Obs        COUNTY                            DISTRICT                  SCHOOL  D9  D10  D11  D12  GRADS
+-----  ------------  ----------------------------------  ----------------------  --  ---  ---  ---  -----
+    1  Los Angeles   Palos Verdes Peninsula Unified      Palos Verdes High        1    1    1    1    310
+    2  Orange        Poway Unified                       Poway High               1    1    1    1    295
+    3  Los Angeles   Los Angeles Unified                 Fresno High             18   22   25   30    276
+    4  Orange        Capistrano Unified                  Capistrano Valley High   2    2    3    3    250
+    5  Los Angeles   Los Angeles Unified                 Roosevelt High          12   15   20   28    206
+    6  Contra Costa  Acalanes Union High                 Acalanes High            1    1    2    2    180
+    7  Los Angeles   Los Angeles Unified                 Garfield High           10   12   14   20    164
+    8  Sacramento    Sacramento City Unified             Sacramento High          9   11   13   16    140
+    9  Orange        Santa Ana Unified                   Santa Ana High           8    9   11   15    124
+   10  Riverside     Riverside Unified                   Riverside High           6    7    9   12    105
+   11  San Diego     San Diego Unified                   Point Loma High          5    6    8   10     91
+   12  Alameda       Alameda Unified                     Alameda High             4    5    6    9     44
+   13  Alameda       Alameda County Office of Education  Envision Academy         1    2    2    3     41
+   14  Alameda       Alameda County Office of Education  FAME Public Charter      2    3    4    5     39
+   15  Alameda       Alameda Unified                     Encinal High             1    1    2    3     17
+
+
+Though it is not entirely clear, each county or school district total has about a 20-30% dropout rate when compared to total graduates.
+The county/school district with the highest number of graduates, Los Angeles county, has about a 30% dropout rate.
+   Research Question:  What are the top four school districts that have the highest percentage of graduate students?
+Rationale: Knowing which areas of California succeed the highest in education is a major factor to be looked at because it can determine what school district parents would want to send their children to school at.  Though each school within a district is different, indicating the school district that has the hihest graduataion rate is what will be looked at by parents as well as the California department of education.
+
+
+  Obs                        DISTRICT  GRADRATE
+-----  ------------------------------  --------
+    1  Palos Verdes Peninsula Unified      99.8
+    2  Poway Unified                       99.7
+    3  Acalanes Union High                 98.9
+    4  Capistrano Unified                  98.4
+
+... 11 more observations (showing 4 of 15)
+
+
+Palos Verdes Peninsula Unified and Poway Unified had the highest gradrate of all school districts in California at 99.8%.
+Acalanes and Capistrano are the other school districts among the top four highest gradrates.
+How do the top 10 counties with the highest number of graduates compare to their graduation rate percentage and how does it compare to the overall graduation percentage in California.
+Rationale: It should be interesting to see whether the schools with the highest number of graduates are at the top of list because of their graduation rate, or if it is just because they have a much larger number of students.
+
+
+  Obs        COUNTY  GRADS  GRADRATE
+-----  ------------  -----  --------
+    1  Los Angeles     310      99.8
+    2  Orange          295      99.7
+    3  Los Angeles     276      91.2
+    4  Orange          250      98.4
+    5  Los Angeles     206      78.9
+    6  Contra Costa    180      98.9
+    7  Los Angeles     164        82
+    8  Sacramento      140      83.2
+    9  Orange          124      88.6
+   10  Riverside       105      90.1
+   11  San Diego        91      86.4
+   12  Alameda          44      69.4
+
+... 3 more observations (showing 12 of 15)
+
+
+Orange county has the highest gradrate among the top 10 schools in terms of graduates at 87.5%.  Fresno county has the lowest at 70.4%.
+It appears as though all of the gradrates for the top counties have a relatviely similar percentage to the state percentage of 80.5%.
