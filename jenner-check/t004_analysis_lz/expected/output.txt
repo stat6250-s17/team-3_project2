@@ -1,0 +1,50 @@
+        Research Question: Did the total number of Hispanic graduates increase from AY2013-2014 to AY2014-2015?
+Rationale: Hispanic graduates forms a large proportion of the total number of graduates. Therefore, it's necessary to compare Hispanic student's changing graduation rate.
+
+                                                  The MEANS Procedure
+
+ Variable      Label                Sum
+ --------------------------------------
+ HISPANIC                   180.0000000
+ HISPANIC1415  HISPANIC     192.0000000
+ --------------------------------------
+
+
+Academic year 2014-2015 have more Hispanic graduates than academic year 2013-2014.
+The amount of Hispanic graduate is increasing year by year.
+                  Research Question: Which race/ethnic students has the most graduates in AY2014-2015?
+                Rationale: This would help identify recent year's highest graduation rate by ethnicity.
+
+                                                  The MEANS Procedure
+
+ Variable               Sum
+ --------------------------
+ HISPANIC       192.0000000
+ AM_IND          86.0000000
+ ASIAN          103.0000000
+ PAC_ISLD       207.0000000
+ FILIPINO         2.0000000
+ AFRICAN_AM      17.0000000
+ WHITE            2.0000000
+ --------------------------
+
+
+Hispanic has the most graduates in academic year 2013-2014.
+White students ranked second.
+Pacific island has the least graduates in academic year 2014-2015.
+                      Research Question: What are the top three districts have the most graduates?
+    Rationale: This would help identify which district is more welcome or which district has higher education level.
+
+
+      CDS_Code                            DISTRICT  GRADS
+--------------  ----------------------------------  -----
+01900170130419  Los Angeles Unified                   276
+01100170118489  Alameda Unified                        44
+01100170112607  Alameda County Office of Education     41
+
+... 2 more observations (showing 3 of 5)
+
+
+Los Angeles Unified, San Diego Unified, and Kern Union High are the top three districts have the most graduates.
+Los Angeles Unified has more than 30,000 graduates which is significantly higher than other districts.
+Both San Diego Unified and Kern Union High have more than 7,500 graduates.

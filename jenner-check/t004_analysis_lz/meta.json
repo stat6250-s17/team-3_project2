@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_analysis_lz",
+  "source_file": "STAT6250-02_s17-team-3_project2_data_analysis_by_LZ.sas",
+  "source_blob_sha": "067dd3b659de8d766d2487e2e08edcefeb584e70",
+  "source_commit": "b72488515ab4b062a1ed024f6afdbdbb050df940",
+  "notes": "LZ's three research questions (Hispanic graduate sum by year via merge+rename, per-race PROC MEANS sums, top districts by GRADS) run with the same PROC MEANS/PROC SORT/PROC PRINT logic and original titles/footnotes. Two mechanical fixes applied: (1) curly/smart quotes in the original title2/footnote1-3 strings (picked up from a word processor) straightened to ASCII quotes -- SAS's lexer only accepts straight quotes for string literals, confirmed by reproducing a lexer error against the literal original text; (2) the merge step's 'id CDS_CODE;' changed to 'by CDS_CODE;' with both inputs pre-sorted -- ID is a PROC-only statement, a keyed DATA step merge needs BY. The OS 'cd' shell-out and sibling include were replaced with small inline DATALINES samples matching the CDE workbook layout. Neither fix is a Jenner bug; both were verified against documented SAS 9.4 behavior before adapting (see run log)."
+}

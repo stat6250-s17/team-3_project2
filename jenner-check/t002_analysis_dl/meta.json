@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_analysis_dl",
+  "source_file": "STAT6250-02_s17-team-3_project2_data_analysis_by_DL.sas",
+  "source_blob_sha": "d72e953ca298e2700c1d048fab590f2233cd4cef",
+  "source_commit": "b72488515ab4b062a1ed024f6afdbdbb050df940",
+  "notes": "DL's three research questions (top schools by TOTAL, top schools by GRADRATE, dropout sums by grade D9-D12) run unmodified via PROC PRINT/PROC SORT/PROC MEANS with original titles/footnotes intact. The OS 'cd' shell-out and %include of the sibling prep script were replaced with the same prep pipeline inlined against a 10-school DATALINES sample (matching the CDE workbook column layout)."
+}

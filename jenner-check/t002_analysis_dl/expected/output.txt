@@ -1,0 +1,56 @@
+Research Question: What are the counties of the top 20 California High Schools that had the highest number of total high school graduates?
+                 Rationale: This would show which counties have the highest populations in California.
+
+
+      CDS_CODE               SCHOOL       COUNTY  GRADRATE  TOTAL
+--------------  -------------------  -----------  --------  -----
+01100170109835  FAME Public Charter  Alameda          80.5     39
+01900170130419  Fresno High          Los Angeles      91.2     11
+01900170140419  Roosevelt High       Los Angeles      78.9      3
+01900170150419  Garfield High        Los Angeles        82      2
+03000170160419  Santa Ana High       Orange           88.6      1
+00700170180419  Point Loma High      San Diego        86.4      0
+01100170112607  Envision Academy     Alameda          85.1      0
+01100170118489  Alameda High         Alameda          69.4      0
+01100170130401  Encinal High         Alameda            75      0
+03300170170419  Riverside High       Riverside        90.1      0
+
+
+Most of the counties found in the top 20 are from Southern California, specifically Los Angeles, Orange, and Riverside.
+This demonstrates that these counties have the highest populations since they have the highest total numbers of graduates while also having high graduate rates. And this makes sense since Los Angeles is one of the most populous cities in the nation.
+                    Research Question: What are the top 20 schools with the highest graduation rate?
+      Rationale: These schools would be interesting to research to see why they have the highest graduation rate.
+
+
+      CDS_CODE               SCHOOL  GRADRATE
+--------------  -------------------  --------
+01900170130419  Fresno High              91.2
+03300170170419  Riverside High           90.1
+03000170160419  Santa Ana High           88.6
+00700170180419  Point Loma High          86.4
+01100170112607  Envision Academy         85.1
+01900170150419  Garfield High              82
+01100170109835  FAME Public Charter      80.5
+01900170140419  Roosevelt High           78.9
+01100170130401  Encinal High               75
+01100170118489  Alameda High             69.4
+
+
+These schools have extremely high graduation rates, very close to 100%. These schools are the best at making sure their students graduate.
+They should be researched to see if they use any interesting stratagies to make this happen and it could be a good idea to try out some of their teaching techniques on other schools that do not have as high of a graduation rate.
+                           Research Question: Which grade has the highest number of dropouts?
+Rationale: This is important to know since then we would know which grade to target the most with counseling or help from teachers.
+
+                                                  The MEANS Procedure
+
+ Variable             Sum
+ ------------------------
+ D9            67.0000000
+ D10           82.0000000
+ D11          101.0000000
+ D12          135.0000000
+ ------------------------
+
+
+The grade with the highest number of dropouts was grade 12.
+This shows that seniors are most likely to drop out of any high school grade. It is surprising that the grade so close to graduating is the one with the most drop outs. Schools might need to target this grade with extra counseling to ensure that they graduate.

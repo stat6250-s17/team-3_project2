@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T00:15:00Z",
+  "_captured_run_id": "r_7c4cb70aeee64096a7a0dff6c903cb29",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote Grads1315_Vert (10 rows, 15 columns).",
+    "NOTE: Wrote Graduates_analytic_file (5 rows, 20 columns).",
+    "NOTE: PROC PRINT completed: 5 observations printed, 6 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

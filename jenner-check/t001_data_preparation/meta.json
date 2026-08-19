@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_data_preparation",
+  "source_file": "STAT6250-02_s17-team-3_project2_data_preparation.sas",
+  "source_blob_sha": "9d4adaafa8bdc99be25928efbaa9c59f6914896b",
+  "source_commit": "b72488515ab4b062a1ed024f6afdbdbb050df940",
+  "notes": "Builds the team's Graduates_analytic_file pipeline (dedup sorts, vertical stack of the two grad-year extracts with CDS_CODE re-cast to character, merge with grad-rate/dropout data, descending sorts). PROC HTTP download of the three CDE .xlsx workbooks replaced with inline DATALINES matching the exact column layout of Grads1314.xlsx/Grads1415.xlsx/GradRates.xlsx (confirmed by reading the shipped workbook bytes); a closing PROC PRINT was appended so the bundle has a visible listing, since the original file ends at the sort step."
+}
